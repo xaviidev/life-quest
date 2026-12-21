@@ -20,8 +20,9 @@ Esta pasta reúne a documentação oficial do produto, suas decisões, arquitetu
 
 1. Documento Mestre — visão consolidada e limites do produto.
 2. PRD — problema, público, escopo, requisitos e critérios de aceitação.
-3. Protocolo de Execução — papéis, fluxo, autoridade e registro de trabalho.
-4. Arquitetura inicial — alternativas, decisões e consequências.
+3. [Plano de Viabilidade Financeira, Comercial e Tecnológica — LQ-BUS-001 v1.0](06-business/PLANO-DE-VIABILIDADE-LIFE-QUEST-v1.0.md) — proposta de negócio, orçamento por gates, estratégia de mercado, arquitetura e critérios de continuidade.
+4. Protocolo de Execução — papéis, fluxo, autoridade e registro de trabalho.
+5. Arquitetura inicial — alternativas, decisões e consequências.
 
 ## Fonte de verdade
 
